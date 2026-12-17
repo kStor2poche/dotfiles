@@ -1,0 +1,10 @@
+mouse_support = true
+article_images_height = "100%"
+
+[theme]
+base16_theme = "gruvbox-dark-hard"
+
+[border_theme]
+framing = "closed"
+focused = "rounded"
+unfocused = "rounded"
